@@ -14,7 +14,7 @@ Focused on creating consistent and predictable interface layouts. Responsible fo
 
 Developer: Igibek Koishybayev, Nirmit Shah,Shuangyi Yang
 
-Responsible for actual writing code。
+Responsible for actual writing code
 
 Tester: Jessica Lichnowski, Khozaima Motiwala
 
