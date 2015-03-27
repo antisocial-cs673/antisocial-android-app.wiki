@@ -29,7 +29,7 @@ Make interface in order.
 4. Security
    Users can make their own choice, all the choices should be reversible. If user make a dangerous choice, system should alert users.
 
-5.Simplicity
+5. Simplicity
    Make our APP easy- use, easy to let people know about it and decrease the probability of users’ mis-operation.
 
 6. Hommization
