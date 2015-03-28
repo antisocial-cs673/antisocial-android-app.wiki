@@ -4,7 +4,7 @@
 
    b). We are going to show our improved UI, timer And improved blocking part code.
 
-2. Move all materials from google drive to GitHub.
+2. Move all documents from google drive to GitHub.
 
 3. Continue implement timer, profile and improving UI.
 
