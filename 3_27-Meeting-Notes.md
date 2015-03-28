@@ -8,3 +8,4 @@
 
 3. Continue implement timer, profile and improving UI.
 
+4. Make plans and goals for iteration 3.
