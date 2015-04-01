@@ -29,4 +29,5 @@
    b). Changed UI design.
 
    c). Add adapter pattern in code.
-3.  Make plans for iteration 3(Discussed a little bit about whether we are going to implement NFC part, or change to anything else).
+
+3.Make plans for iteration 3(Discussed a little bit about whether we are going to implement NFC part, or change to anything else).
