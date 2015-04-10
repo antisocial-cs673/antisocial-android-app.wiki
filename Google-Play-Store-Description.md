@@ -1,0 +1,8 @@
+#Google Play Store Description:
+
+Is social media affecting your productivity? Anti-Social for Android enables users to block those distractions at the tap of a button! 
+
+* Select the apps you wish to block from a list of every application installed on your device
+* Create different profiles, so that you can quickly access which apps you'd like to block when you're at work, school, etc.
+* Set a timer, so that when it expires, blocked apps can run freely again
+* Browse the ranking boards, so you can see where you stack against your friends
