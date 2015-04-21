@@ -18,11 +18,11 @@ Whats New
 
 ## Additional Information
 
-### Application Created
-February 2015
-
-Application Last Updated
+### Application Created         Application Last Updated
 20 April
+February 2015  
+
+
 
 Size
 Varies with device
