@@ -7,3 +7,16 @@ Is social media affecting your productivity? Anti-Social for Android enables use
 * Set a timer, so that when it expires, blocked apps can run freely again
 * Browse the ranking boards, so you can see where you stack against your friends
 * We are serious in helping you become more productive. Remember you can undo once you activate the application
+
+Whats New 
+
+* A whole new UI to make the application navigation quick and easy
+* 
+*
+*
+
+
+Additional Information
+
+Application Created
+February 2015
