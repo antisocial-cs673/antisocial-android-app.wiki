@@ -16,9 +16,9 @@ Whats New
 *
 
 
-## Additional Information
+#### Additional Information
 
-### Application Created        
+##### Application Created        
 20 April
 
 #####Application Last Updated
@@ -26,14 +26,14 @@ February 2015
 
 
 
-Size
+#####Size
 Varies with device
 
-Current Rating
+#####Current Rating
 Low Maturity
 
-In-app Products
+#####In-app Products
 Currently in beta mode. No in app products :)
 
-Support
+#####Support
 antisocialalert@gmail.com
